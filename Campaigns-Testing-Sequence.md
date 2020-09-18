@@ -70,5 +70,5 @@ Campaigns functional tests (h/t/ @dkoo)
 
 ### Test 6 results:
 - [ ] In a new incognito window, all campaigns are displayed, as expected.
-- [ ] When visting the page with the `utm_source=suppress+this` or `utm_source=suppres%20this` param, Campaigns A-C are displayed, while Campaign D is not, as expected.
+- [ ] When visting the page with the `utm_source=suppress+this` or `utm_source=suppress%20this` param, Campaigns A-C are displayed, while Campaign D is not, as expected.
 - [ ] NOT WORKING (?): After navigating to a new page, without the `utm_source` param: Campaign D is displayed again. Expected: the suppression should be remembered across pages once it happens the first time. Marked (?) as I'm not sure whether my expectation is correct? 
